@@ -8,6 +8,7 @@
 [15. 3Sum](https://leetcode.com/problems/3sum)<br>
 [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses)<br>
 [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists)<br>
+[33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array)<br>
 [39. Combination Sum](https://leetcode.com/problems/combination-sum)<br>
 [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)<br>
 [57. Insert Interval](https://leetcode.com/problems/insert-interval/)<br>
